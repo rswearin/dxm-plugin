@@ -1,6 +1,6 @@
 {
   "name": "dxm",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Search DXM media, check creative reviews and propose new brand assets in your connected workspace.",
   "author": {
     "name": "DXM",
@@ -9,6 +9,18 @@
   },
   "homepage": "https://www.dxm.com/developers",
   "license": "Proprietary",
+  "displayName": "DXM",
   "icon": "./assets/icon.png",
-  "privacyPolicy": "https://www.dxm.com/privacy"
+  "privacyPolicy": "https://www.dxm.com/privacy",
+  "supportUrl": "https://www.dxm.com/developers",
+  "termsOfServiceUrl": "https://www.dxm.com/terms",
+  "documentationUrl": "https://www.dxm.com/developers",
+  "repository": "https://github.com/rswearin/dxm-plugin",
+  "keywords": [
+    "design",
+    "media",
+    "brand",
+    "review",
+    "creative"
+  ]
 }
