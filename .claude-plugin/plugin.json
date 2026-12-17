@@ -1,0 +1,14 @@
+{
+  "name": "dxm",
+  "version": "0.2.0",
+  "description": "Search DXM media, check creative reviews and propose new brand assets in your connected workspace.",
+  "author": {
+    "name": "DXM",
+    "email": "info@dxm.com",
+    "url": "https://www.dxm.com"
+  },
+  "homepage": "https://www.dxm.com/developers",
+  "license": "Proprietary",
+  "icon": "./assets/icon.png",
+  "privacyPolicy": "https://www.dxm.com/privacy"
+}
