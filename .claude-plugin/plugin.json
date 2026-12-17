@@ -1,17 +1,17 @@
 {
-  "name": "dxm",
-  "version": "0.2.1",
+  "name": "dxm-designer",
+  "version": "0.2.2",
   "description": "Search DXM media, check creative reviews and propose new brand assets in your connected workspace.",
   "author": {
-    "name": "DXM",
+    "name": "Design X Machine",
     "email": "info@dxm.com",
     "url": "https://www.dxm.com"
   },
   "homepage": "https://www.dxm.com/developers",
   "license": "Proprietary",
-  "displayName": "DXM",
-  "icon": "./assets/icon.png",
-  "privacyPolicy": "https://www.dxm.com/privacy",
+  "displayName": "DXM Designer",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.dxm.com/privacy",
   "supportUrl": "https://www.dxm.com/developers",
   "termsOfServiceUrl": "https://www.dxm.com/terms",
   "documentationUrl": "https://www.dxm.com/developers",
